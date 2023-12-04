@@ -1,6 +1,6 @@
 * [home]()
 * [analyseren](🔎Analyseren)
 * [ontwerpen](✏️Ontwerpen)
-* [bouwen](🔨 bouwen)
+* [Bouwen](🔨 Bouwen)
 * [integreren](⚙️Integreren)
 * [testen](🔬Testen)
