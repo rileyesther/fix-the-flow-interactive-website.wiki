@@ -2,5 +2,5 @@
 * [analyseren](🔎Analyseren)
 * [ontwerpen](✏️Ontwerpen)
 * [bouwen](🔨Bouwen)
-* [integreren](⚙️Integreren)
+* [⚙️ Integreren](⚙️ Integreren)
 * [testen](🔬Testen)
