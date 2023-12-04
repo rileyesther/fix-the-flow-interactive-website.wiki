@@ -1,4 +1,4 @@
-* [home]()
+* [home](Home)
 * [analyseren](🔎Analyseren)
 * [ontwerpen](✏️Ontwerpen)
 * [bouwen](🔨Bouwen)
