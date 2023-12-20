@@ -1,12 +1,12 @@
-###Maak een lijst met taken die je wilt testen
+## Maak een lijst met taken die je wilt testen
 
 De gebruiker moet mappen kunnen aanmaken om  de bewaarde huizen te kunnen ordenen.
 
-##Verander de taken in scenarios
+## Verander de taken in scenarios
 
 Jij en je partner gaan eindelijk een huis kopen maar hebben niet veel tijd om samen te kijken.
 
-##proeftest de scenarios
+## proeftest de scenarios
 Gebruiker 1: Duidelijk dat je mappen aan kan maken en deze kan delen met mensen, interactie met form duidelijk te navigeren.
 - feedback: nav bar duidelijker maken, waar bevind ik me.
 - Inplaats van een + het een duidelijke label geven, vb maak 'map aan'.
