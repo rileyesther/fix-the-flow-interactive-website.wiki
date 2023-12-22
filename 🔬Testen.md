@@ -30,3 +30,5 @@ De term "zero state" duidt op de initiële fase waarin een bezoeker verkeert bij
 Op mijn platform wordt de zero state grafisch weergegeven op de hoofdpagina van 'Mijn lijsten', waar nog geen zichtbare lijsten zijn aangemaakt. Een lege toestand verschijnt met een uitnodiging die de bezoeker aanmoedigt om hun eerste lijst te creëren door op de daarvoor bestemde knop te klikken.
 
 De nadruk op deze zero state is cruciaal omdat het de bezoeker een helder startpunt verschaft en hen stimuleert tot actie, namelijk het aanmaken van hun eerste lijst.
+
+![Screen Shot 2023-12-22 at 11 00 45](https://github.com/rileyesther/fix-the-flow-interactive-website/assets/144009597/a103af28-acae-4415-98e5-bdb18d555888)
