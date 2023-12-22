@@ -22,3 +22,11 @@ Feedback is informatie die aangeeft wat we goed doen en waar we nog kunnen verbe
 ### Feedforward:
 
 Feedforward bestaat uit suggesties en ideeën die ons helpen om onze interactie te verbeteren en te leren. Het gaat niet alleen over wat er in het verleden is gebeurd, maar ook over hoe we in de toekomst effectiever kunnen zijn.
+
+### Zero state
+
+De term "zero state" duidt op de initiële fase waarin een bezoeker verkeert bij het eerste bezoek of als er nog geen handelingen zijn verricht. Bij het genereren van lijsten op mijn website komt de zero state naar voren wanneer de bezoeker nog geen lijsten heeft gemaakt.
+
+Op mijn platform wordt de zero state grafisch weergegeven op de hoofdpagina van 'Mijn lijsten', waar nog geen zichtbare lijsten zijn aangemaakt. Een lege toestand verschijnt met een uitnodiging die de bezoeker aanmoedigt om hun eerste lijst te creëren door op de daarvoor bestemde knop te klikken.
+
+De nadruk op deze zero state is cruciaal omdat het de bezoeker een helder startpunt verschaft en hen stimuleert tot actie, namelijk het aanmaken van hun eerste lijst.
